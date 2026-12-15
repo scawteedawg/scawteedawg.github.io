@@ -1,0 +1,4 @@
+nfc-links.csv
+card-content-*.zip
+.DS_Store
+node_modules/
