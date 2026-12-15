@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Card editor</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✏️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/editor.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">🎁 <span>Card editor</span></div>
+    <nav class="tabs" role="tablist">
+      <button data-tab="slides" class="on">Slides</button>
+      <button data-tab="people">People</button>
+      <button data-tab="settings">Settings</button>
+    </nav>
+    <div class="top-actions">
+      <span id="saved" class="saved">Saved</span>
+      <div class="menu">
+        <button id="open-btn" class="btn">Open ▾</button>
+        <div class="menu-list" id="open-menu" hidden>
+          <button data-act="load-site">Load the published card</button>
+          <button data-act="import-zip">Open an exported zip…</button>
+          <hr>
+          <button data-act="new" class="danger">Start over (blank)</button>
+        </div>
+      </div>
+      <button id="export-btn" class="btn primary">Export</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- SLIDES -->
+    <section id="tab-slides" class="tab on">
+      <aside class="slide-list-wrap">
+        <ol id="slide-list" class="slide-list"></ol>
+        <div class="add-slide">
+          <p class="label">Add a slide</p>
+          <div id="add-types" class="add-types"></div>
+        </div>
+      </aside>
+      <div id="slide-form" class="slide-form"></div>
+      <aside class="preview-wrap">
+        <div class="preview-bar">
+          <label>Preview as
+            <select id="preview-as"></select>
+          </label>
+        </div>
+        <div class="phone"><iframe id="preview" src="../index.html?preview" title="Preview"></iframe></div>
+        <div class="preview-controls">
+          <button class="btn" id="pv-prev" title="Previous slide">◀</button>
+          <button class="btn" id="pv-play">▶ Play from here</button>
+          <button class="btn" id="pv-next" title="Next slide">▶</button>
+        </div>
+        <p class="hint">Click a slide on the left to edit it. Changes show up here right away.</p>
+      </aside>
+    </section>
+
+    <!-- PEOPLE -->
+    <section id="tab-people" class="tab">
+      <div class="panel">
+        <h2>Groups</h2>
+        <p class="hint">Slides can be limited to a group (on the slide's "Who sees it" setting). Everyone else skips those slides.</p>
+        <div id="groups" class="groups"></div>
+        <form id="add-group" class="inline-form">
+          <input name="label" placeholder="New group, e.g. Work friends" required>
+          <button class="btn">Add group</button>
+        </form>
+      </div>
+      <div class="panel">
+        <h2>People <span id="people-count" class="count"></span></h2>
+        <p class="hint">Each person gets their own link to write onto an NFC tag. The link opens with their name. <b>Once a tag is written, don't change its code.</b> Names and groups can change any time; just export again.</p>
+        <table class="people">
+          <thead><tr><th>Name</th><th>Group</th><th>Code</th><th>Link</th><th title="Tick once the NFC tag is written. Locks the code.">Tag written</th><th></th></tr></thead>
+          <tbody id="people-rows"></tbody>
+        </table>
+        <div class="row-actions">
+          <button class="btn" id="add-person">Add person</button>
+          <button class="btn" id="bulk-person">Paste a list…</button>
+          <button class="btn" id="dl-links">Download links (.csv)</button>
+        </div>
+        <p class="hint" id="link-length"></p>
+      </div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section id="tab-settings" class="tab">
+      <div class="panel" id="settings-card"></div>
+      <div class="panel" id="settings-reply"></div>
+      <div class="panel" id="settings-defaults"></div>
+      <div class="panel" id="settings-key"></div>
+    </section>
+  </main>
+
+  <dialog id="picker" class="picker">
+    <form method="dialog" class="picker-head">
+      <h3 id="picker-title">Choose a photo</h3>
+      <button class="btn" value="cancel">Close</button>
+    </form>
+    <div class="picker-drop" id="picker-drop">
+      <label class="btn primary">Upload <span id="picker-kind">photos</span>
+        <input type="file" id="picker-file" multiple hidden>
+      </label>
+      <span>or drop files here</span>
+    </div>
+    <div id="picker-grid" class="picker-grid"></div>
+    <div class="picker-foot" id="picker-foot" hidden>
+      <button class="btn primary" id="picker-done">Add selected</button>
+    </div>
+  </dialog>
+
+  <dialog id="modal" class="modal">
+    <form method="dialog">
+      <h3 id="modal-title"></h3>
+      <div id="modal-body"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </form>
+  </dialog>
+
+  <input type="file" id="zip-input" accept=".zip,application/zip" hidden>
+  <div id="toast" class="toast" hidden></div>
+
+  <script type="module" src="../assets/js/editor.js"></script>
+</body>
+</html>

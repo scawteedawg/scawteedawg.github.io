@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0d3b2e">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎁</text></svg>">
+  <title>Wrapped</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/player.css">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div id="slides"></div>
+    <div id="bars"></div>
+    <button id="mute" hidden aria-label="Mute">
+      <svg class="on" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+      <svg class="off" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zm15.6 3 2.4-2.4-1.4-1.4-2.4 2.4-2.4-2.4-1.4 1.4 2.4 2.4-2.4 2.4 1.4 1.4 2.4-2.4 2.4 2.4 1.4-1.4z"/></svg>
+    </button>
+    <div id="hint">Tap to keep going →</div>
+
+    <div id="gift" role="button" tabindex="0" aria-label="Open your card">
+      <div class="gift-art" aria-hidden="true">
+        <div class="lid"><span class="bow"></span></div>
+        <div class="box"></div>
+      </div>
+      <p class="gift-for">For <span id="gift-name">you</span></p>
+      <p id="gift-status">Unwrapping…</p>
+    </div>
+
+    <div id="locked" hidden>
+      <div class="locked-inner">
+        <p class="locked-emoji">🎁</p>
+        <h1>This one's a gift.</h1>
+        <p>Tap the tag on your Christmas card to open it.</p>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="assets/js/player.js"></script>
+</body>
+</html>
