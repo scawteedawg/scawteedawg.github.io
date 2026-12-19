@@ -1,13 +1,10 @@
 <header class="site-header">
-  <div class="wrapper">
+  <div class="wrapper top-bar">
     <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    <nav>{% include nav.html items=site.sites %}</nav>
+    {% assign top = site.sites[0].children | default: site.sites %}
+    <nav class="menu">{% include nav.html items=top %}</nav>
   </div>
 </header>
-<style>
-  .site-tree { list-style: none; margin: 0 0 10px 0; }
-  .site-tree .site-tree { margin-left: 1.2em; }
-</style>
 {% if page.mathjax %}
 <script>window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>

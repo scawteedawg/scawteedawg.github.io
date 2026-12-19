@@ -1,0 +1,59 @@
+---
+---
+
+@import "minima";
+
+/* Title on the left, menu on the right, wrapping on small screens */
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 24px;
+}
+.site-title { float: none; }
+
+/* Top row of the menu */
+.menu .site-tree {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.menu > .site-tree {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+.menu li { position: relative; margin: 0; }
+.menu a {
+  display: block;
+  color: #424242;
+  line-height: 54px;
+  white-space: nowrap;
+}
+.menu a:hover, .menu a.current { color: #2a7ae2; text-decoration: none; }
+.menu .has-children > a::after { content: " \25BE"; font-size: 0.8em; }
+
+/* Dropdowns for nested pages */
+.menu .site-tree .site-tree {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -12px;
+  z-index: 10;
+  min-width: 180px;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 6px 0;
+}
+.menu .site-tree .site-tree a { line-height: 1.5; padding: 6px 12px; }
+.menu .site-tree .site-tree .site-tree { top: 0; left: 100%; }
+.menu li:hover > .site-tree,
+.menu li:focus-within > .site-tree { display: block; }
+
+/* Tighter rows on phones */
+@media (max-width: 600px) {
+  .menu a { line-height: 36px; }
+}
