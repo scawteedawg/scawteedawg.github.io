@@ -21,7 +21,7 @@
 title: Scotty Tilton
 description: Math at UCSD and MiraCosta.
 github_username: scawteedawg
-theme: minima
+theme: tactile # options include architect, cayman, dinky, hacker, leapday, merlot, midnight, minima, minimal, modernist, slate, tactile, timemachine
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
