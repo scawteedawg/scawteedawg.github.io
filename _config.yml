@@ -1,3 +1,18 @@
 title: Scotty Tilton
 about: This is my github website. It is currently under construction. 
 github_username: scawteedawg
+sites:
+  - name: Home
+    url: https://scawteedawg.github.io
+    children:
+      - name: Teaching
+        url: https://scawteedawg.github.io/teaching.md
+      - name: Research
+        url: https://scawteedawg.github.io/research.md
+      - name: Fun math
+        url: https://scawteedawg.github.io/funmath.md
+      - name: Fun Personal
+        url: https://scawteedawg.github.io/funpersonal.md
+        children:
+        - name: Math Collectibles
+          url: https://scawteedawg.github.io/mathcollectibles.md
