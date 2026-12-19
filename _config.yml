@@ -1,18 +1,57 @@
+# title: Scotty Tilton
+# about: This is my github website. It is currently under construction. 
+# github_username: scawteedawg
+# theme: minima
+# sites:
+#   - name: Home
+#     url: https://scawteedawg.github.io
+#     children:
+#       - name: Teaching
+#         url: https://scawteedawg.github.io/teaching.md
+#       - name: Research
+#         url: https://scawteedawg.github.io/research.md
+#       - name: Fun math
+#         url: https://scawteedawg.github.io/funmath.md
+#       - name: Fun Personal
+#         url: https://scawteedawg.github.io/funpersonal.md
+#         children:
+#         - name: Math Collectibles
+#           url: https://scawteedawg.github.io/mathcollectibles.md
+
 title: Scotty Tilton
-about: This is my github website. It is currently under construction. 
+description: Math at UCSD and MiraCosta.
 github_username: scawteedawg
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      mathjax: true
+
 sites:
   - name: Home
-    url: https://scawteedawg.github.io
+    url: /
     children:
       - name: Teaching
-        url: https://scawteedawg.github.io/teaching.md
+        url: /teaching.html
       - name: Research
-        url: https://scawteedawg.github.io/research.md
+        url: /research.html
+      - name: Blog
+        url: /blog.html
       - name: Fun math
-        url: https://scawteedawg.github.io/funmath.md
+        url: /funmath.html
       - name: Fun Personal
-        url: https://scawteedawg.github.io/funpersonal.md
+        url: /funpersonal.html
         children:
-        - name: Math Collectibles
-          url: https://scawteedawg.github.io/mathcollectibles.md
+          - name: Math Collectibles
+            url: /mathcollectibles.html
