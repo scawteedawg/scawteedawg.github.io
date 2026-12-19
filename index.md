@@ -5,8 +5,8 @@ title: Home
 # Hello World! 
 ## I'm Scotty Tilton
 | | | | |
-| :--: |  :--: | :--: | :--: | 
-| | | | ![Photo of Me](./coogi.jpeg)
+| --- |  ---- | ---- | ---- | 
+| | | | ![Photo of Me](./coogi.jpeg){:width="50%"}
 > ![Note] Office: UCSD APM 2230 
 > email: stilton@ucsd.edu or stilton@miracosta.edu or scottctilton@gmail.com
 
