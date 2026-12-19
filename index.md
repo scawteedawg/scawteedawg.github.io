@@ -4,13 +4,20 @@ title: Home
 
 # Hello World! 
 ## I'm Scotty Tilton
+| | | | |
+| :--: |  :--: | :--: | :--: | 
+| | | | ![Photo of Me](./coogi.jpeg)
+> ![Note] Office: UCSD APM 2230 
+> email: stilton@ucsd.edu or stilton@miracosta.edu or scottctilton@gmail.com
 
-I like math and here I am [at my website](https://mathweb.ucsd.edu/~stilton)
+I like math and here is my [old website](https://mathweb.ucsd.edu/~stilton). You can even see my [even older website](https://mathweb.ucsd.edu/~stilton/oldfiles) here if you want.
 
 
 ---
-# Blog
+# Links
 
-[First Post](./03-17-2026.md)
-
-[Check out my teaching links](./teaching.md)
+- [Check out my teaching links](./teaching.md)
+- [Research](./research.md)
+- [Fun Math](./funmath.md)
+- [Fun Personal](./funpersonal.md)
+- [Math ``Collectibles''](./mathcollectibles.md)

@@ -1,3 +1,6 @@
+---
+title: Teaching
+---
 # Teaching 
 
 I love to teach. I just taught some classes! 
