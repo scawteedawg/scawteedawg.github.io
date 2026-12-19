@@ -22,7 +22,7 @@ I teach math at UC San Diego, MiraCosta College, and Art of Problem Solving.
 | ------ | ------ | ---- | ---- | ---- | 
 | UC San Diego | MATH 10A: Calculus I | Instructor | Fall 2026 | [Evaluations](./evaluations/UCSD-10A-F26.pdf)
 | UC San Diego | MATH 3C: Precalculus | Instructor | Fall 2026 | [Evaluations](./evaluations/UCSD-3C-F26.pdf)
-| MiraCosta College | MATH 260: Calculus III | Instructor | Fall 2026 | [Evaluations] [Evaluations](./evaluations/MiraCosta-MATH260-F26.pdf)
+| MiraCosta College | MATH 260: Calculus III | Instructor | Fall 2026 | [Evaluations](./evaluations/MiraCosta-MATH260-F26.pdf)
 | Art of Problem Solving | Honors Math 6: Prealgebra | Instructor | AY 2026--27 |
 
 ## Summer and spring 2026
