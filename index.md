@@ -4,8 +4,9 @@ title: Home
 
 # Hello World! 
 ## I'm Scotty Tilton
+
 | | | | |
-| ---- |  ---- | ---- | ---- | 
+| ----- |  ----- | ----- | ----- | 
 | | | | ![Photo of Me](./coogi.jpeg){:width="50%"}|
 
 > Office: UCSD APM 2230 
