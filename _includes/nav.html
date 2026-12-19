@@ -1,0 +1,8 @@
+<ul class="site-tree">
+{% for item in include.items %}
+  <li>
+    <a href="{{ item.url | relative_url }}">{{ item.name }}</a>
+    {% if item.children %}{% include nav.html items=item.children %}{% endif %}
+  </li>
+{% endfor %}
+</ul>
