@@ -8,7 +8,7 @@ mathjax: true
 
 ## Manim for March 2024 from the AMS [Epsilon of Math Calendar](https://bookstore.ams.org/MBK/147)
 
-> [Click here to see all the videos!](https://mathweb.ucsd.edu/~stilton/manimvideos.html)
+> [Click here to see all the videos!](https://youtube.com/playlist?list=PLfTptrZfjgIQ&si=fNTglcr-Pt8xHT2-)
 
 ## Riddle-y problems
 
