@@ -66,9 +66,10 @@ I teach math at UC San Diego, MiraCosta College, and Art of Problem Solving.
 
 ## Mentorship
 
-- Letters to a Pre-Scientist, AY 2024-25
+- [Twoples](https://sites.google.com/view/twoples/home?authuser=0), AY 2025-26
+- [Letters to a Pre-Scientist](https://prescientist.org/), AY 2024-25
 - MGSC Graduate Mentorship Program, AY 2021--22, 2023--24 and 2024--25
-- Undergraduate Directed Reading Program: Manifolds (Summer 2024), Dynamical Systems (Spring 2024, and Spring 2020 at Montana State)
+- Undergraduate Directed Reading Programs: Manifolds (Summer 2024, UCSD), Dynamical Systems (Spring 2024, UCSD and Spring 2020 at Montana State)
 
 ## Links for students
 
