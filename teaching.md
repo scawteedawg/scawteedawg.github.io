@@ -9,12 +9,12 @@ I teach math at UC San Diego, MiraCosta College, and Art of Problem Solving.
 
 | School | Course | Term | Site | 
 | ------ | ------ | ---- | ---- |
-| UC San Diego | MATH 3B: Foundations of Precalculus | Winter 2027 | [3B Site](./_teaching/w27-3b/w27-3b.md) |
-| UC San Diego | MATH 3C: Precalculus | Winter 2027 | [3C Site](./_teaching/w27-3c/w27-3c.md) |
+| UC San Diego | MATH 3B: Foundations of Precalculus | Winter 2027 | [3B Site](./teaching/w27-3b/w27-3b.md) |
+| UC San Diego | MATH 3C: Precalculus | Winter 2027 | [3C Site](./teaching/w27-3c/w27-3c.md) |
 | UC San Diego | MATH 3B: Foundations of Precalculus | Spring 2027 |
 | UC San Diego | MATH 10A: Calculus I | Spring 2027 | 
-| MiraCosta College | MATH 260: Calculus III | Spring 2027 | [260 Site](./_teaching/s27-260/s27-260.md) |
-| MiraCosta College | MATH C2210 | Spring 2027 | [C2210 Site](./_teaching/s27-c2210/s27-c2210.md) |
+| MiraCosta College | MATH 260: Calculus III | Spring 2027 | [260 Site](./teaching/s27-260/s27-260.md) |
+| MiraCosta College | MATH C2210 | Spring 2027 | [C2210 Site](./teaching/s27-c2210/s27-c2210.md) |
 
 ## Fall 2026 and 2026--27
 
