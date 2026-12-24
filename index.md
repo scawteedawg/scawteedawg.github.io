@@ -31,3 +31,5 @@ I like math and here is my [old website](https://mathweb.ucsd.edu/~stilton). You
 - [Fun Math](./funmath.md)
 - [Fun Personal](./funpersonal.md)
 - [Math ``Collectibles''](./mathcollectibles.md)
+
+<a href="https://info.flagcounter.com/m2a0"><img src="https://s11.flagcounter.com/count2/m2a0/bg_F5F5F5/txt_000000/border_F5F5F5/columns_3/maxflags_15/viewers_3/labels_0/pageviews_0/flags_0/percent_0/" alt="Free counters!" border="0"></a>
