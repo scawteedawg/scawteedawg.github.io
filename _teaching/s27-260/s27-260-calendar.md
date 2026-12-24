@@ -1,3 +1,7 @@
+---
+title: Spring 2027, MATH 260 Calendar
+---
+
 # Calculus III (MATH 260) Calendar, Spring 2027
 
 MiraCosta College, TuTh. Chapters 11-15.

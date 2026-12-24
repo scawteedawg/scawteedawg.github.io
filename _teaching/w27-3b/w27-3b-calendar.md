@@ -1,3 +1,7 @@
+---
+title: Winter 2027, MATH 3B Calendar
+---
+
 # Math 3B Calendar, Winter 2027
 
 UC San Diego, MWF. Sections are OpenStax Precalculus 2e unless marked CA (OpenStax College Algebra).
