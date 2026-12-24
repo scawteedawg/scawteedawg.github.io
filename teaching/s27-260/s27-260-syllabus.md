@@ -2,7 +2,7 @@
 title: Spring 2027, MATH 260 Syllabus
 ---
 
-# MATH 260 Syllabus, Spring 2027
+# MATH 260 DRAFT Syllabus, Spring 2027
 
 - **Instructor:** Scotty Tilton, stilton@miracosta.edu
 - **Class:** TuTh, time and room TBD. Any Zoom link will be on Canvas.

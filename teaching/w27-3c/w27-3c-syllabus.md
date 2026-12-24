@@ -2,7 +2,7 @@
 title: Winter 2027, MATH 3C Syllabus
 ---
 
-# Math 3C Syllabus, Winter 2027
+# Math 3C DRAFT Syllabus, Winter 2027
 
 - **Instructor:** Scotty Tilton, stilton@ucsd.edu, APM 2230
 - **Class:** MWF, time and room TBD

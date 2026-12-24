@@ -2,7 +2,7 @@
 title: Spring 2027, MATH C2210 Syllabus
 ---
 
-# MATH C2210 Syllabus, Spring 2027
+# MATH C2210 DRAFT Syllabus, Spring 2027
 
 - **Instructor:** Scotty Tilton, stilton@miracosta.edu
 - **Class:** MW, time and room TBD
